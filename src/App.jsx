@@ -24,7 +24,7 @@ function App() {
       setResult(null);
 
       const response = await fetch(
-        "http://localhost:5000/api/brief/generate",
+        "import.meta.env.VITE_API_URL/api/brief/generate",
         {
           method: "POST",
           headers: {
